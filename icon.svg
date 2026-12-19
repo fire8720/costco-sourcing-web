@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="코스트코 소싱 검증기">
+  <rect width="512" height="512" rx="116" fill="#0F172A"/>
+  <g transform="rotate(-10 256 264)">
+    <path d="M134 196 L256 124 L378 196 L378 356 Q378 380 354 380 L158 380 Q134 380 134 356 Z" fill="#FFFFFF"/>
+    <circle cx="256" cy="166" r="11" fill="#0F172A"/>
+    <rect x="168" y="222" width="176" height="18" rx="9" fill="#0A7F5A"/>
+    <g fill="#0F172A">
+      <rect x="168" y="262" width="12" height="74" rx="3"/>
+      <rect x="190" y="262" width="5" height="74"/>
+      <rect x="204" y="262" width="16" height="74" rx="3"/>
+      <rect x="230" y="262" width="5" height="74"/>
+      <rect x="244" y="262" width="9" height="74" rx="3"/>
+      <rect x="262" y="262" width="16" height="74" rx="3"/>
+      <rect x="288" y="262" width="5" height="74"/>
+      <rect x="302" y="262" width="12" height="74" rx="3"/>
+      <rect x="324" y="262" width="5" height="74"/>
+      <rect x="336" y="262" width="9" height="74" rx="2"/>
+    </g>
+  </g>
+  <circle cx="386" cy="126" r="46" fill="#0A7F5A"/>
+  <path d="M364 126 L380 142 L410 110" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
