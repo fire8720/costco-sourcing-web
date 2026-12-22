@@ -18,9 +18,9 @@
   :root{
     color-scheme: light only;
     --bg:#F8FAFC; --card:#FFFFFF; --fill:#F1F5F9; --fill2:#E2E8F0;
-    --text:#0F172A; --quiet:#64748B; --faint:#94A3B8;
+    --text:#0F172A; --quiet:#5B6B80; --faint:#64748B;
     --key:#0F172A; --onkey:#FFFFFF;
-    --go:#0A7F5A; --go-bg:#E3F5EC;
+    --go:#097351; --go-bg:#E3F5EC;
     --cond:#A15C07; --cond-bg:#FEF3C7;
     --out:#B91C1C; --out-bg:#FEE2E2;
     --line:#E2E8F0;
@@ -30,9 +30,9 @@
     :root{
       color-scheme: light only;
       --bg:#F8FAFC; --card:#FFFFFF; --fill:#F1F5F9; --fill2:#E2E8F0;
-      --text:#0F172A; --quiet:#64748B; --faint:#94A3B8;
+      --text:#0F172A; --quiet:#5B6B80; --faint:#64748B;
       --key:#0F172A; --onkey:#FFFFFF;
-      --go:#0A7F5A; --go-bg:#E3F5EC;
+      --go:#097351; --go-bg:#E3F5EC;
       --cond:#A15C07; --cond-bg:#FEF3C7;
       --out:#B91C1C; --out-bg:#FEE2E2;
       --line:#E2E8F0;
@@ -136,7 +136,7 @@
   .item-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;margin-top:9px}
   .src{font-size:10.5px;color:var(--faint);line-height:1.35;min-width:0}
   .open{font-size:11.5px;font-weight:800;color:var(--quiet);white-space:nowrap;flex:none}
-  .delbtn{min-height:36px;padding:0 10px;border-radius:10px;background:var(--out-bg);color:var(--out);font-size:11.5px;font-weight:800;flex:none}
+  .delbtn{min-height:44px;min-width:44px;padding:0 10px;border-radius:10px;background:var(--out-bg);color:var(--out);font-size:11.5px;font-weight:800;flex:none}
   .empty{padding:28px 16px;text-align:center;color:var(--quiet);font-size:13px;line-height:1.55}
   .empty strong{display:block;color:var(--text);font-size:15px;font-weight:800;margin-bottom:4px}
 
@@ -307,7 +307,7 @@
 
   /* ── 외부 시세 검색 링크 ── */
   .linkrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;min-width:0}
-  .linkrow a,.linkbtn{display:inline-flex;align-items:center;justify-content:center;gap:3px;min-height:38px;padding:0 11px;border-radius:999px;
+  .linkrow a,.linkbtn{display:inline-flex;align-items:center;justify-content:center;gap:3px;min-height:44px;padding:0 11px;border-radius:999px;
     background:var(--fill);color:var(--text);font-size:11.5px;font-weight:800;text-decoration:none;white-space:nowrap}
   .linkrow a:active{transform:scale(.97)}
   .linkrow a.costco{background:var(--go-bg);color:var(--go)}
@@ -315,7 +315,7 @@
   .linkrow a.enuri{background:var(--cond-bg);color:var(--cond)}
   .linkbtn.linkdisabled{opacity:.45;pointer-events:none}
   .item .linkrow{gap:5px;margin-top:9px}
-  .item .linkrow a,.item .linkrow .linkbtn{min-height:34px;padding:0 9px;font-size:10.5px}
+  .item .linkrow a,.item .linkrow .linkbtn{min-height:44px;padding:0 10px;font-size:11px}
   .linkscard{margin-bottom:12px}
   .linkscard .lk-title{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:13px;font-weight:800}
   .linkscard .lk-sub{font-size:11px;color:var(--quiet);margin-top:3px;line-height:1.45}
@@ -324,7 +324,7 @@
   .scanbanner{background:var(--cond-bg);color:var(--cond);border-radius:14px;padding:11px 12px;font-size:12px;line-height:1.5;font-weight:600}
   .scanbanner[hidden]{display:none}
   .scanbanner b{font-weight:800}
-  .scanbanner .bbtn{display:inline-flex;align-items:center;min-height:38px;margin-top:7px;padding:0 12px;border-radius:10px;background:var(--cond);color:#fff;font-size:12px;font-weight:800}
+  .scanbanner .bbtn{display:inline-flex;align-items:center;min-height:44px;margin-top:7px;padding:0 12px;border-radius:10px;background:var(--cond);color:#fff;font-size:12px;font-weight:800}
   .camstage{position:relative;margin-top:10px;border-radius:16px;overflow:hidden;background:#0F172A;aspect-ratio:4/3;max-height:46dvh;display:flex;align-items:center;justify-content:center}
   .camstage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;background:#0F172A}
   .camstage.live video{opacity:1}
@@ -349,7 +349,7 @@
   .photowrap{position:relative;margin-top:2px;border-radius:14px;overflow:hidden;background:var(--fill);border:1px solid var(--line)}
   .photowrap[hidden]{display:none}
   .photowrap img{display:block;width:100%;max-height:190px;object-fit:cover;background:#fff}
-  .photoclear{position:absolute;top:8px;right:8px;min-height:34px;padding:0 10px;border-radius:999px;background:rgba(15,23,42,.74);color:#fff;font-size:11px;font-weight:800}
+  .photoclear{position:absolute;top:8px;right:8px;min-height:44px;padding:0 10px;border-radius:999px;background:rgba(15,23,42,.74);color:#fff;font-size:11px;font-weight:800}
 
   /* ── 설정 바텀시트 ── */
   .setsec + .setsec{margin-top:16px;padding-top:16px;border-top:1px solid var(--fill)}
@@ -360,7 +360,7 @@
   .keyrow .inp{flex:1;min-width:0}
   .keyrow .mini{flex:none;min-height:48px;padding:0 12px;border-radius:12px;background:var(--fill);font-size:12px;font-weight:800;color:var(--text)}
   .setlinks{margin-top:8px}
-  .setlinks a{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 12px;border-radius:10px;background:var(--go-bg);color:var(--go);font-size:12px;font-weight:800;text-decoration:none}
+  .setlinks a{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 12px;border-radius:10px;background:var(--go-bg);color:var(--go);font-size:12px;font-weight:800;text-decoration:none}
   .testresult{margin-top:8px;font-size:12px;line-height:1.5;color:var(--quiet);min-height:18px}
   .testresult.ok{color:var(--go);font-weight:700}
   .testresult.err{color:var(--out);font-weight:700}
@@ -379,10 +379,14 @@
   .sheet-x{width:44px;height:44px;border-radius:50%;background:var(--fill);font-size:14px;font-weight:800;color:var(--quiet);display:flex;align-items:center;justify-content:center;flex:none}
   .sheet-body{padding:2px 16px 18px;overflow-y:auto;-webkit-overflow-scrolling:touch;min-height:0;flex:1 1 auto}
   .sheet-foot{flex:none;padding:10px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:rgba(248,250,252,.97)}
+  @media (min-width:760px){
+    .sheet-wrap{align-items:center;justify-content:center;padding:24px}
+    .sheet{width:min(600px,100%);max-height:86dvh;border-radius:22px}
+  }
   .sheet .field{margin-top:10px}
   .sheet .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   .mini-chips{display:flex;gap:5px;margin-top:6px;min-width:0}
-  .mini-chip{flex:0 0 auto;min-height:36px;padding:0 13px;border-radius:999px;background:var(--fill);font-size:12px;font-weight:700;color:var(--quiet)}
+  .mini-chip{flex:0 0 auto;min-height:44px;padding:0 13px;border-radius:999px;background:var(--fill);font-size:12px;font-weight:700;color:var(--quiet)}
   .mini-chip[aria-pressed="true"]{background:var(--key);color:var(--onkey)}
   select.inp{appearance:none;-webkit-appearance:none;padding-right:34px;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' fill='none' stroke='%2364748B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
@@ -1583,7 +1587,7 @@
       if (currentFilter === 'mine'){
         box.innerHTML = '<div class="card empty"><strong>아직 직접 추가한 후보가 없어요</strong>위의 ‘+ 매장 할인상품 추가’로 매장에서 본 할인상품을 바로 넣거나, 계산기에서 값을 넣고 ‘후보 리스트에 저장’을 누르면 여기에 쌓입니다.</div>';
       } else if (currentFilter === 'go'){
-        box.innerHTML = '<div class="card empty"><strong>8% 컷을 통과한 후보가 없어요</strong>현재 기본 9종은 모두 기준 시나리오 8% 미달입니다. 조건부 1종(바툼)도 최적 조건에서만 통과합니다.</div>';
+        box.innerHTML = '<div class="card empty"><strong>8% 컷을 통과한 후보가 없어요</strong>기준 시나리오(수수료 6.63% · 광고 7% · 반품 4%)에서 실질 마진율 8% 이상인 후보가 아직 없습니다. ‘조건부’ 필터에서 최적 조건 통과 후보를 보거나, 계산기에서 판매가를 조정해 불러와 보세요.</div>';
       } else {
         box.innerHTML = '<div class="card empty"><strong>이 조건에 맞는 후보가 없어요</strong>다른 필터를 눌러 보세요.</div>';
       }
@@ -1739,6 +1743,32 @@
         if (srU){ srU.textContent = ''; srU.className = ''; }
         var snU = document.getElementById('stripNote');
         if (snU){ snU.textContent = '목표 판매가 입력 전'; }
+      }
+      return;
+    }
+    if (!(num(S.storePrice) > 0)){
+      $('#calcResult').innerHTML = '' +
+        '<div class="res-head">' +
+          '<span class="badge unknown">매입가 입력 전</span>' +
+          '<span class="res-sub">코스트코 매장가(행사가)를 입력하면 v2 기준 마진·판정이 바로 계산됩니다</span>' +
+        '</div>' +
+        '<div class="res-main">' +
+          '<div class="res-lab">v2 실질 기여마진</div>' +
+          '<div class="res-num flat">—<span class="unit">원</span></div>' +
+          '<div class="res-rate quiet">매장가가 비어 있어 마진을 계산하지 않았습니다 · 택배 ' + won(c.ship) + ' 기준</div>' +
+        '</div>' +
+        '<div class="compare">매장가를 입력하면 <b>실질 마진·8% 컷 판정·최소 판매가</b>가 바로 계산됩니다.</div>';
+      var stripM = document.getElementById('calcStrip');
+      if (stripM){
+        stripM.hidden = (currentTab !== 'calc');
+        var sbM = document.getElementById('stripBadge');
+        if (sbM){ sbM.className = 'badge unknown'; sbM.textContent = '매입가 입력 전'; }
+        var smM = document.getElementById('stripMargin');
+        if (smM){ smM.textContent = '—'; smM.className = 'flat'; }
+        var srM = document.getElementById('stripRate');
+        if (srM){ srM.textContent = ''; srM.className = ''; }
+        var snM = document.getElementById('stripNote');
+        if (snM){ snM.textContent = '매장가 입력 전'; }
       }
       return;
     }
@@ -1969,7 +1999,14 @@
     toast('검색 정보를 저장했어요 · 카드에도 반영됩니다');
   }
 
+  var deleteArmTimer = null;
+  function disarmDelete(){
+    var b = $('#btnDelete');
+    if (b){ b.removeAttribute('data-confirm'); b.textContent = '이 후보 삭제'; }
+    if (deleteArmTimer){ clearTimeout(deleteArmTimer); deleteArmTimer = null; }
+  }
   function renderSaveState(){
+    disarmDelete();
     var del = $('#btnDelete');
     del.hidden = !S.editingCustomId;
     var row = document.querySelector('.btnrow');
@@ -2064,6 +2101,7 @@
     renderResult();
     renderSaveState();
     saveDraft();
+    toast('새 입력으로 비웠어요');
     $('#inName').focus();
   }
 
@@ -2277,6 +2315,8 @@
         else if (id === 'inPack') el.value = fmtNum(S.packCost);
         else if (id === 'inSrc') el.value = fmtNum(S.sourcingCost);
         else if (id === 'inFixed') el.value = fmtNum(S.monthlyFixed);
+        else if (id === 'inAd') el.value = String(S.adRate);
+        else if (id === 'inRet') el.value = String(S.returnRate);
       });
     });
 
@@ -2412,7 +2452,16 @@
     $('#btnSave').addEventListener('click', saveCandidate);
     $('#btnReset').addEventListener('click', resetCalc);
     $('#btnDelete').addEventListener('click', function(){
-      if (S.editingCustomId) deleteEditing();
+      if (!S.editingCustomId) return;
+      if (this.getAttribute('data-confirm') === '1'){
+        disarmDelete();
+        deleteEditing();
+        return;
+      }
+      this.setAttribute('data-confirm', '1');
+      this.textContent = '정말 삭제할까요?';
+      if (deleteArmTimer) clearTimeout(deleteArmTimer);
+      deleteArmTimer = setTimeout(disarmDelete, 3500);
     });
   }
 
@@ -2482,8 +2531,30 @@
     syncSaleLinks();
     updateSaleSheetCalc();
   }
-  function openSaleSheet(){
+  var sheetOpener = null;
+  var lastSheetCloseAt = 0;
+  function rememberOpener(opener, fallback){
+    var a = (opener && opener.tagName) ? opener : document.activeElement;
+    if (!a || a === document.body || (a.closest && a.closest('.sheet-wrap'))) a = fallback || null;
+    sheetOpener = a;
+    return sheetOpener;
+  }
+  function restoreOpener(){
+    var a = sheetOpener; sheetOpener = null;
+    if (a && a.focus && document.contains(a) && a.getClientRects().length){
+      try { a.focus({ preventScroll:true }); } catch(e){ try { a.focus(); } catch(e2){} }
+    }
+  }
+  function focusDialogStart(sel){
+    setTimeout(function(){
+      var c = $(sel);
+      if (c){ try { c.focus({ preventScroll:true }); } catch(e){ try { c.focus(); } catch(e2){} } }
+    }, 60);
+  }
+  function openSaleSheet(opener){
     resetSaleSheet();
+    lastSheetCloseAt = 0;
+    rememberOpener(opener, $('#btnAddSale'));
     $('#saleSheet').hidden = false;
     document.body.style.overflow = 'hidden';
     setTimeout(function(){ try { e_focusName(); } catch(err){} }, 60);
@@ -2508,9 +2579,12 @@
     setSalePhoto(photoDataUrl || null);
     syncSaleLinks();
     updateSaleSheetCalc();
+    lastSheetCloseAt = 0;
+    rememberOpener(null, $('#btnScan'));
     $('#saleSheet').hidden = false;
     document.body.style.overflow = 'hidden';
     if (!p.name){ setTimeout(function(){ try { e_focusName(); } catch(err){} }, 60); }
+    else { focusDialogStart('#saleClose'); }
   }
   function e_focusName(){
     var n = $('#saleName');
@@ -2520,7 +2594,9 @@
     var wrap = $('#saleSheet');
     if (!wrap || wrap.hidden) return;
     wrap.hidden = true;
+    lastSheetCloseAt = Date.now();
     document.body.style.overflow = '';
+    if ($('#scanSheet').hidden && $('#settingsSheet').hidden) restoreOpener();
   }
   function saveSaleItem(){
     var e = saleEls();
@@ -2576,7 +2652,7 @@
   }
   function bindSaleSheet(){
     var e = saleEls();
-    $('#btnAddSale').addEventListener('click', openSaleSheet);
+    $('#btnAddSale').addEventListener('click', function(){ openSaleSheet(this); });
     $('#saleClose').addEventListener('click', closeSaleSheet);
     $('#saleScrim').addEventListener('click', closeSaleSheet);
     $('#saleSave').addEventListener('click', saveSaleItem);
@@ -2584,6 +2660,23 @@
     e.itemNo.addEventListener('input', syncSaleLinks);
     document.addEventListener('keydown', function(ev){
       if (ev.key === 'Escape' && $('#saleSheet') && !$('#saleSheet').hidden) closeSaleSheet();
+    });
+    document.addEventListener('click', function(ev){
+      if (Date.now() - lastSheetCloseAt < 350){ ev.stopPropagation(); ev.preventDefault(); }
+    }, true);
+    document.addEventListener('keydown', function(ev){
+      if (ev.key !== 'Tab') return;
+      var openWraps = [document.getElementById('saleSheet'), document.getElementById('scanSheet'), document.getElementById('settingsSheet')];
+      var wrap = null;
+      for (var i = 0; i < openWraps.length; i++){ if (openWraps[i] && !openWraps[i].hidden){ wrap = openWraps[i]; break; } }
+      if (!wrap) return;
+      var f = Array.prototype.filter.call(wrap.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]):not([type="hidden"]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])'), function(el){ return el.getClientRects().length > 0; });
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      var active = document.activeElement;
+      if (ev.shiftKey){
+        if (active === first || !wrap.contains(active)){ ev.preventDefault(); last.focus(); }
+      } else if (active === last || !wrap.contains(active)){ ev.preventDefault(); first.focus(); }
     });
     e.name.addEventListener('input', updateSaleSheetCalc);
     e.sell.addEventListener('input', updateSaleSheetCalc);
@@ -2688,6 +2781,7 @@
     box.hidden = false;
     box.className = 'scanstatus' + (kind === 'err' ? ' err' : (kind === 'ok' ? ' ok' : ''));
     box.innerHTML = (kind === 'busy' ? '<i class="spinner" aria-hidden="true"></i>' : '') + '<span>' + esc(text) + '</span>';
+    if (kind === 'err' || kind === 'ok'){ try { box.scrollIntoView({ block:'nearest', behavior:'auto' }); } catch(e){} }
   }
   function showScanPreview(dataUrl){
     var box = $('#scanPreview'), img = $('#scanPreviewImg');
@@ -3086,7 +3180,7 @@
       scanMsg('바코드를 읽지 못했어요. 바코드가 크게 보이도록 가까이 비춰 주세요.', 'err');
     }
   }
-  function openScanSheet(){
+  function openScanSheet(opener){
     var sheet = $('#scanSheet'); if (!sheet) return;
     scanState.barcodeNo = ''; scanState.lastParsed = null; scanState.photo = null; scanState.lastCanvas = null;
     updateScanKeyBanner();
@@ -3096,15 +3190,22 @@
     setScanBusy(false);
     var msg = $('#camMsg');
     if (msg) msg.textContent = '카메라 권한을 허용하면 라이브 미리보기가 열립니다. 권한이 없으면 아래 ‘사진 촬영/앨범 선택’을 이용하세요.';
+    lastSheetCloseAt = 0;
+    rememberOpener(opener, $('#btnScan'));
     sheet.hidden = false;
     document.body.style.overflow = 'hidden';
+    focusDialogStart('#scanClose');
     startCamera();
   }
   function closeScanSheet(){
     var sheet = $('#scanSheet'); if (!sheet || sheet.hidden) return;
     stopCamera();
     sheet.hidden = true;
-    if ($('#saleSheet').hidden && $('#settingsSheet').hidden) document.body.style.overflow = '';
+    lastSheetCloseAt = Date.now();
+    if ($('#saleSheet').hidden && $('#settingsSheet').hidden){
+      document.body.style.overflow = '';
+      restoreOpener();
+    }
   }
   function scanManualInput(){
     var photo = scanState.photo || null;
@@ -3122,7 +3223,7 @@
     st.textContent = k ? ('저장됨 ' + maskKey(k)) : '저장 안 됨';
     st.className = 'keystate' + (k ? '' : ' off');
   }
-  function openSettingsSheet(){
+  function openSettingsSheet(opener){
     var sheet = $('#settingsSheet'); if (!sheet) return;
     var inp = $('#setKey');
     inp.type = 'password'; inp.value = getApiKey();
@@ -3137,13 +3238,20 @@
     }
     var tr = $('#testResult'); if (tr){ tr.className = 'testresult'; tr.textContent = ''; }
     var ir = $('#importResult'); if (ir){ ir.className = 'testresult'; ir.textContent = ''; }
+    lastSheetCloseAt = 0;
+    rememberOpener(opener, $('#btnSettings'));
     sheet.hidden = false;
     document.body.style.overflow = 'hidden';
+    focusDialogStart('#settingsClose');
   }
   function closeSettingsSheet(){
     var sheet = $('#settingsSheet'); if (!sheet || sheet.hidden) return;
     sheet.hidden = true;
-    if ($('#saleSheet').hidden && $('#scanSheet').hidden) document.body.style.overflow = '';
+    lastSheetCloseAt = Date.now();
+    if ($('#saleSheet').hidden && $('#scanSheet').hidden){
+      document.body.style.overflow = '';
+      restoreOpener();
+    }
   }
   function onModelSelectChange(){
     var sel = $('#setModelSelect'), cw = $('#customModelWrap'), ci = $('#setModelCustom');
@@ -3152,6 +3260,7 @@
       try { ci.focus(); } catch(e){}
     } else {
       cw.hidden = true;
+      ci.value = '';
       setModel(sel.value);
       toast('판독 모델을 ' + getModel() + '(으)로 설정했어요');
     }
@@ -3250,7 +3359,7 @@
     fr.readAsText(file);
   }
   function bindScan(){
-    $('#btnScan').addEventListener('click', openScanSheet);
+    $('#btnScan').addEventListener('click', function(){ openScanSheet(this); });
     $('#scanClose').addEventListener('click', closeScanSheet);
     $('#scanScrim').addEventListener('click', closeScanSheet);
     $('#btnShoot').addEventListener('click', captureVideoFrame);
@@ -3267,7 +3376,7 @@
     });
   }
   function bindSettings(){
-    $('#btnSettings').addEventListener('click', openSettingsSheet);
+    $('#btnSettings').addEventListener('click', function(){ openSettingsSheet(this); });
     $('#settingsClose').addEventListener('click', closeSettingsSheet);
     $('#settingsScrim').addEventListener('click', closeSettingsSheet);
     $('#btnToggleKey').addEventListener('click', function(){
@@ -3279,7 +3388,10 @@
     $('#btnClearKey').addEventListener('click', clearKeyFromSettings);
     $('#btnTestKey').addEventListener('click', testGeminiKey);
     $('#setModelSelect').addEventListener('change', onModelSelectChange);
-    $('#setModelCustom').addEventListener('change', function(){ if (this.value.trim()) setModel(this.value); });
+    $('#setModelCustom').addEventListener('change', function(){
+      if ($('#customModelWrap').hidden) return;
+      if (this.value.trim()) setModel(this.value);
+    });
     $('#btnExport').addEventListener('click', exportBackup);
     $('#importFileInput').addEventListener('change', function(ev){
       var f = ev.target.files && ev.target.files[0];
